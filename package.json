@@ -1,0 +1,23 @@
+{
+  "name": "dynamic-nft-defense-poc",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.0.1",
+    "chai": "^6.0.1",
+    "hardhat": "^3.0.6",
+    "mocha": "^11.7.2"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.4.0",
+    "ethers": "^6.15.0"
+  },
+  "type": "module"
+}
